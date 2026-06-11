@@ -1,0 +1,16 @@
+[
+  {
+    "org_name": "your-org",
+    "integration_type": "github-cloud-app",
+    "owner": "your-org",
+    "repo_name": "your-repo",
+    "branch": "master"
+  },
+  {
+    "org_name": "your-org",
+    "integration_type": "github-cloud-app",
+    "owner": "your-org",
+    "repo_name": "websocket",
+    "branch": "master"
+  }
+]

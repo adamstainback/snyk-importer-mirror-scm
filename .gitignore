@@ -1,0 +1,24 @@
+# Secrets / local env
+.env
+.env.*
+
+# Generated import manifests (regenerate with the exporter scripts)
+gh_import_template.json
+
+# Run logs
+*_import_log.csv
+repo_import_log.csv
+org_import_log.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
